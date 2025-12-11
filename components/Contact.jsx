@@ -20,7 +20,7 @@ export default function Contact() {
                   type="text" 
                   id="name"
                   className="w-full px-4 py-3 bg-muted border border-white/10 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground transition-all"
-                  placeholder="John Doe"
+                  placeholder="Enter your name"
                 />
               </div>
               <div className="space-y-2">
@@ -29,7 +29,7 @@ export default function Contact() {
                   type="email" 
                   id="email"
                   className="w-full px-4 py-3 bg-muted border border-white/10 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground transition-all"
-                  placeholder="john@example.com"
+                  placeholder="Enter your email"
                 />
               </div>
             </div>
@@ -52,7 +52,7 @@ export default function Contact() {
                 id="message"
                 rows="6"
                 className="w-full px-4 py-3 bg-muted border border-white/10 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground transition-all resize-none"
-                placeholder="Your message here..."
+                placeholder="Enter your message here..."
               ></textarea>
             </div>
             

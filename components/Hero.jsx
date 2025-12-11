@@ -1,12 +1,22 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Hero() {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
-      {/* Background Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-background to-secondary/20 -z-10" />
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/30 rounded-full blur-[128px] -z-10" />
-      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-secondary/30 rounded-full blur-[128px] -z-10" />
+      {/* Background Image */}
+      <div className="absolute inset-0 -z-20">
+        <Image
+          src="/hero-bg.png"
+          alt="VelHade Background"
+          fill
+          className="object-cover opacity-40"
+          priority
+        />
+      </div>
+      {/* Background Gradient Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-transparent to-background -z-10" />
+
       
       <div className="container mx-auto px-6 text-center z-10">
         <h1 className="text-5xl md:text-7xl font-bold mb-6 tracking-tight">
